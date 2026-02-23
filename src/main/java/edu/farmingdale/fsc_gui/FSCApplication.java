@@ -7,13 +7,13 @@ import javafx.stage.Stage;
 
 import java.io.IOException;
 
-public class HelloApplication extends Application {
+public class FSCApplication extends Application {
     @Override
     public void start(Stage stage) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("hello-view.fxml"));
+        FXMLLoader fxmlLoader = new FXMLLoader(FSCApplication.class.getResource("fsc-view.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 1200, 700);
-        scene.getStylesheets().add(HelloApplication.class.getResource("styles.css").toExternalForm());
-        stage.setTitle("Hello!");
+        scene.getStylesheets().add(FSCApplication.class.getResource("styles.css").toExternalForm());
+        stage.setTitle("FSC CSC325_Full Stack Project!");
         stage.setMinWidth(900);
         stage.setMinHeight(600);
         stage.setScene(scene);

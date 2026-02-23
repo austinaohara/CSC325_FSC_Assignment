@@ -13,7 +13,7 @@
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 
-<VBox fx:id="rootVBox" alignment="TOP_CENTER" prefHeight="627.0" prefWidth="1067.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="edu.farmingdale.fsc_gui.HelloController">
+<VBox fx:id="rootVBox" alignment="TOP_CENTER" prefHeight="627.0" prefWidth="1067.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="edu.farmingdale.fsc_gui.FSCController">
     <padding>
         <Insets fx:id="rootPaddingInsets" bottom="30.0" />
     </padding>

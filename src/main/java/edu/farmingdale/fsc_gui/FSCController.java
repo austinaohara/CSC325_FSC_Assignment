@@ -11,7 +11,7 @@ import javafx.scene.control.TreeItem;
 import javafx.scene.control.TreeTableColumn;
 import javafx.scene.control.TreeTableView;
 
-public class HelloController {
+public class FSCController {
     @FXML
     private TreeTableView<Student> studentTreeTableView;
 
