@@ -1,0 +1,114 @@
+#rootVBox {
+    -fx-background-color: #b7b7b7;
+}
+
+#mainMenuBar {
+    -fx-background-color: #a55300;
+}
+
+#mainMenuBar .label {
+    -fx-text-fill: #222222;
+}
+
+#mainMenuBar .menu:hover,
+#mainMenuBar .menu:showing {
+    -fx-background-color: #ba6b1f;
+}
+
+#mainContentHBox {
+    -fx-background-color: #bf8433;
+}
+
+#studentImageView {
+    -fx-background-color: #ffffff;
+    -fx-padding: 6;
+}
+
+#studentTreeTableView {
+    -fx-background-color: #d9d9d9;
+    -fx-border-color: transparent;
+    -fx-control-inner-background: #d9d9d9;
+}
+
+#studentTreeTableView .virtual-flow,
+#studentTreeTableView .clipped-container,
+#studentTreeTableView .sheet {
+    -fx-background-color: #d9d9d9;
+}
+
+#studentTreeTableView .column-header-background {
+    -fx-background-color: #a2a2a2;
+}
+
+#studentTreeTableView .column-header,
+#studentTreeTableView .filler {
+    -fx-background-color: #a2a2a2;
+}
+
+#studentTreeTableView .column-header .label {
+    -fx-text-fill: #ededed;
+    -fx-font-weight: normal;
+    -fx-alignment: CENTER-LEFT;
+    -fx-text-alignment: left;
+}
+
+#studentTreeTableView .tree-table-row-cell {
+    -fx-background-color: #d9d9d9;
+    -fx-table-cell-border-color: transparent;
+}
+
+#studentTreeTableView .tree-table-row-cell:selected {
+    -fx-background-color: #d9d9d9;
+    -fx-background-insets: 0;
+    -fx-border-color: #2f2f2f;
+    -fx-border-width: 2;
+}
+
+#studentTreeTableView:focused .tree-table-row-cell:selected {
+    -fx-background-color: #d9d9d9;
+}
+
+#studentTreeTableView .tree-table-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2f2f2f;
+}
+
+#studentTreeTableView .tree-table-row-cell:selected .tree-table-cell {
+    -fx-text-fill: #2f2f2f;
+}
+
+#studentTreeTableView .virtual-flow .scroll-bar:vertical,
+#studentTreeTableView .virtual-flow .scroll-bar:horizontal {
+    -fx-opacity: 0;
+    -fx-padding: -7;
+}
+
+#rightPanelVBox {
+    -fx-background-color: #5de500;
+    -fx-padding: 6 8 8 8;
+}
+
+#rightPanelVBox .text-field {
+    -fx-background-color: #f2f2f2;
+    -fx-text-fill: #2f2f2f;
+    -fx-prompt-text-fill: #9a9a9a;
+    -fx-background-radius: 3;
+    -fx-border-radius: 3;
+}
+
+#rightPanelVBox .text-field:focused {
+    -fx-border-color: #4f8ffb;
+    -fx-border-width: 1;
+}
+
+#actionButtonsVBox .button {
+    -fx-background-color: #bf8533;
+    -fx-text-fill: #000000;
+    -fx-background-radius: 12;
+    -fx-padding: 9 18 9 18;
+    -fx-font-size: 18px;
+}
+
+#actionButtonsVBox .button:hover {
+    -fx-background-color: #cf9550;
+}
